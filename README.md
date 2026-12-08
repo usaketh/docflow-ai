@@ -20,6 +20,3 @@ Static HTML/CSS/JS dashboard -> FastAPI -> LangGraph conditional workflow -> SQL
 
 ## Tests
 `python -m pytest -q` from project root. Tests cover local workflows and API behavior. Live API, LangGraph, PostgreSQL and browser rendering require separate verification. Docker configuration inherited from v1; not tested. No public deployment, authentication, OCR, production security or real regulatory policy. Do not expose publicly or upload real documents. No React in v2: dependency-free frontend chosen for reliable local setup.
-
-## Interview talking points
-Explain conditional routing, structured extraction vs deterministic validation, cosine similarity, prompt injection risks, evidence checks, latency and cost, human review and how to add authentication, robust evaluations and a vector database. Describe AI-assisted development accurately. Demonstrate clean and missing-document cases; do not claim production experience from this prototype.
