@@ -1,0 +1,3 @@
+document_type: insurance card
+patient_id: DEMO-001
+claim_amount: 1000

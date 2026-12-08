@@ -1,0 +1,3 @@
+document_type: onboarding form
+employee_id: DEMO-001
+start_date: 2027-01-01

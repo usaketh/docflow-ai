@@ -1,0 +1,3 @@
+document_type: pay stub
+applicant_id: DEMO-001
+monthly_income: 1000
